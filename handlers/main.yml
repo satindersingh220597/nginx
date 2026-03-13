@@ -1,0 +1,8 @@
+---
+# handlers file for ngin
+
+  - name: start nginx
+    service :
+      name : "{{ item1 }}"
+      state : started 
+
